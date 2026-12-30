@@ -88,16 +88,6 @@ const APPS = [
     categories: ["kids"],
     description:
       "A friendly racing game for little drivers. Simple controls, bright scenery and fun races against cute computer cars — easy to pick up and play on any device."
-  },
-  {
-    name: "Where Was I?",
-    url: "https://geopuzzle-web.vercel.app/",
-    icon: "🗺️",
-    accent: "#14b8a6",
-    tags: ["Brain", "Puzzle"],
-    categories: ["brain", "puzzle"],
-    description:
-      "A solver and map for the Sunday Times 'Where Was I?' cryptic location puzzle. Paste in a puzzle and watch every clue come to life on an accurate interactive map as you work out the mystery location."
   }
 ];
 
