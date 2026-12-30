@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Michael's App Arcade — Games &amp; Puzzles</title>
+  <meta name="description" content="A colourful showcase of games and puzzle apps by Michael O'Sullivan. Play each app in a new window." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎮</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="blobs" aria-hidden="true">
+    <span class="blob blob-1"></span>
+    <span class="blob blob-2"></span>
+    <span class="blob blob-3"></span>
+  </div>
+
+  <header class="hero">
+    <p class="hero-badge">🎮 10 apps &amp; counting</p>
+    <h1>Michael's <span class="grad-text">App Arcade</span></h1>
+    <p class="hero-sub">
+      Word games, brain teasers, kids' puzzles and more — all free to play in your browser.
+      Pick one below and it opens in a new window.
+    </p>
+    <div class="hero-actions">
+      <button class="btn btn-primary" id="surpriseBtn">🎲 Surprise me</button>
+      <a class="btn btn-ghost" href="#apps">Browse all apps ↓</a>
+    </div>
+  </header>
+
+  <main id="apps" class="container">
+    <div class="toolbar">
+      <div class="filters" role="group" aria-label="Filter apps by category">
+        <button class="chip is-active" data-filter="all">All</button>
+        <button class="chip" data-filter="word">Word</button>
+        <button class="chip" data-filter="puzzle">Puzzles</button>
+        <button class="chip" data-filter="kids">Kids</button>
+        <button class="chip" data-filter="brain">Brain</button>
+      </div>
+      <label class="search">
+        <span class="sr-only">Search apps</span>
+        <input id="searchInput" type="search" placeholder="Search apps…" autocomplete="off" />
+      </label>
+    </div>
+
+    <p class="empty" id="emptyState" hidden>No apps match that search — try another word.</p>
+
+    <section class="grid" id="appGrid" aria-live="polite"></section>
+  </main>
+
+  <footer class="footer">
+    <p>Made by Michael O'Sullivan · <span id="year"></span></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
