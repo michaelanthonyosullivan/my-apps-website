@@ -96,13 +96,6 @@ body {
   box-shadow: 0 10px 24px rgba(124, 58, 237, 0.35);
 }
 .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 14px 30px rgba(124, 58, 237, 0.45); }
-.btn-ghost {
-  background: #fff;
-  color: var(--ink);
-  border: 2px solid #e4defc;
-}
-.btn-ghost:hover { transform: translateY(-2px); border-color: #c4b5fd; }
-
 /* ---------- Toolbar ---------- */
 .container { max-width: 1180px; margin: 0 auto; padding: 10px 20px 60px; }
 
