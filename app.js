@@ -162,9 +162,27 @@ filterButtons.forEach((btn) => {
 
 searchInput.addEventListener("input", render);
 
+let toastTimer;
+function showToast(app) {
+  const toast = document.getElementById("toast");
+  toast.textContent = "🎲 Opening " + app.name + " in a new window…";
+  toast.classList.add("is-visible");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => toast.classList.remove("is-visible"), 2500);
+}
+
 surpriseBtn.addEventListener("click", () => {
   const pick = APPS[Math.floor(Math.random() * APPS.length)];
-  window.open(pick.url, "_blank", "noopener,noreferrer");
+  showToast(pick);
+  // A synthetic anchor click is treated as a user gesture by every browser,
+  // unlike window.open(), so popup blockers don't swallow it.
+  const link = document.createElement("a");
+  link.href = pick.url;
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+  document.body.appendChild(link);
+  link.click();
+  link.remove();
 });
 
 document.getElementById("year").textContent = new Date().getFullYear();

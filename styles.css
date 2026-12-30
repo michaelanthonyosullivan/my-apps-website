@@ -243,6 +243,31 @@ body {
   padding: 40px 0;
 }
 
+/* ---------- Toast ---------- */
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: 28px;
+  transform: translate(-50%, 120%);
+  background: var(--ink);
+  color: #fff;
+  font-weight: 800;
+  font-size: 0.95rem;
+  padding: 14px 24px;
+  border-radius: 999px;
+  box-shadow: 0 12px 30px rgba(30, 27, 75, 0.3);
+  opacity: 0;
+  pointer-events: none;
+  transition: transform 0.25s ease, opacity 0.25s ease;
+  z-index: 100;
+  max-width: calc(100vw - 32px);
+  text-align: center;
+}
+.toast.is-visible {
+  transform: translate(-50%, 0);
+  opacity: 1;
+}
+
 /* ---------- Footer ---------- */
 .footer {
   text-align: center;
@@ -275,5 +300,5 @@ body {
 
 @media (prefers-reduced-motion: reduce) {
   .blob { animation: none; }
-  .card, .btn, .chip, .card-link { transition: none; }
+  .card, .btn, .chip, .card-link, .toast { transition: none; }
 }
