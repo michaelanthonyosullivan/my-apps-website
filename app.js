@@ -4,8 +4,8 @@ const APPS = [
     url: "https://cdmos.vercel.app/",
     icon: "🔢",
     accent: "#7c3aed",
-    tags: ["Brain", "Word"],
-    categories: ["brain", "word"],
+    tags: ["Word"],
+    categories: ["word"],
     description:
       "A take on the classic TV game show. Tackle Letters rounds to build the longest word, Numbers rounds to hit the target, and the Conundrum finale to crack the nine-letter anagram — against the clock."
   },
